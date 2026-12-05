@@ -24,8 +24,8 @@ jobs:
           java-version: '25'
           cache: 'gradle'
 
-      - name: Build with Gradle
-        run: ./gradlew buildPlugin
+      - name: Build and test with Gradle
+        run: ./gradlew check buildPlugin
 
       - name: Upload plugin zip
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
